@@ -1,0 +1,60 @@
+.container{
+    display: grid;
+    grid-template-columns: 120px 120px 120px;
+    grid-template-rows: 120px 120px 120px;
+    grid-gap: 5px 5px;
+    margin-left: 350px;
+
+    
+}
+body{
+    background-color: #D9E5D6;
+}
+
+h1{
+    display: flex;
+    margin-top: 0;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+}
+
+.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    font-size: 80px;
+    background-color: #FF9633;
+    color: black;
+    border: 2px solid black;
+}
+.New{
+    margin-left: 200px;
+    height: 50px;
+    width: 150px;
+    font-size: 20px;
+    border-radius: 15px;
+    background-color: #001524;
+    color: aliceblue;
+}
+
+.msg{
+    display: flex;
+    justify-content: center;
+
+}
+.msg_Container{
+    color: #03120E;
+    font-size: 55px;
+    margin-bottom: 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    font-weight: bold;
+    color: #EF5B5B;
+}
+.hide{
+    display: none;
+}
